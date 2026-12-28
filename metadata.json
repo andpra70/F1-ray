@@ -1,0 +1,8 @@
+{
+  "name": "F1 Atari ray",
+  "description": "Formula 1 arcade anni 80 in raytracing WebGL2 in tempo reale con riflessioni, ombre, tutti i 4 circuiti classici, qualifiche, avversari, suoni originali e controlli mobile ultra-semplici.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
